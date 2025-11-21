@@ -1,0 +1,33 @@
+{
+  "name": "Investment",
+  "type": "object",
+  "properties": {
+    "tipo": {
+      "type": "string",
+      "enum": [
+        "aporte",
+        "saque"
+      ],
+      "description": "Tipo da movimenta\u00e7\u00e3o"
+    },
+    "valor": {
+      "type": "number",
+      "description": "Valor da movimenta\u00e7\u00e3o"
+    },
+    "data": {
+      "type": "string",
+      "format": "date",
+      "description": "Data da movimenta\u00e7\u00e3o"
+    },
+    "descricao": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o do investimento ou motivo do saque"
+    }
+  },
+  "required": [
+    "tipo",
+    "valor",
+    "data",
+    "descricao"
+  ]
+}
